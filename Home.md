@@ -23,7 +23,7 @@ This is the official documentation hub for **HopeConnect** — a full-stack huma
 
 ##  System Architecture
 
-HopeConnect uses a **Modular MVC Architecture** (Model–View–Controller), designed for scalability, performance, and separation of concerns:
+HopeConnect uses a **Modular MVC Architecture** (Model–View–Controller), designed for scalability, performance, maintainability and tracking the code(best thing in this architecture):
 
 - **Model Layer**: Defines the database structures (MySQL).
 - **Controller Layer**: Handles business logic and processing requests/responses.
@@ -31,7 +31,6 @@ HopeConnect uses a **Modular MVC Architecture** (Model–View–Controller), des
 - **Middleware Layer**: Implements JWT auth, validation, error handling, logging, etc.
 - **Database Layer**: Relational schema in MySQL to manage users, donations, orphans, messages, and more.
 
-> ✅ View more on [Architecture](Architecture)
 
 ---
 
