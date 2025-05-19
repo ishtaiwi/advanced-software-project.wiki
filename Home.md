@@ -51,7 +51,8 @@ HopeConnect bridges the gap between donors and orphaned children by providing a 
 - **Volunteer**: Offers services and gets matched with requests  
 
 ---
-# 🏗️ System Architecture - HopeConnect
+
+#  System Architecture - HopeConnect
 
 ## Overview
 
@@ -59,7 +60,7 @@ The **HopeConnect** platform follows a **modular, layered architecture** using t
 
 ---
 
-## ⚙️ Architecture Style: MVC (Model–View–Controller)
+## Architecture Style: MVC (Model–View–Controller)
 
 - **Model**: Represents the application's data structure and interacts with the database (MySQL). Examples: `Orphan`, `User`, `Donation`, `VolunteerRequest`.
 - **View**: (Optional for now) Could be integrated with React or HTML/CSS for dashboards or chat interfaces.
@@ -67,7 +68,7 @@ The **HopeConnect** platform follows a **modular, layered architecture** using t
 
 ---
 
-## 🧱 System Layers
+##  System Layers
 
 ```plaintext
 |------------------------|
@@ -77,7 +78,7 @@ The **HopeConnect** platform follows a **modular, layered architecture** using t
 |------------------------|
 | Controller Layer       |  → Handles logic, validation, and processing
 |------------------------|
-| middelware/Helper Layer   |  → Reusable functions (e.g., JWT, logging)
+| middleware/Helper Layer|  → Reusable functions (e.g., JWT, logging)
 |------------------------|
 |   Data Access Layer    |  → MySQL with MySQL2 for queries
 |------------------------|
@@ -85,6 +86,7 @@ The **HopeConnect** platform follows a **modular, layered architecture** using t
 |------------------------|
 
 ---
+
 #  Database Architecture - HopeConnect
 
 The `hopeconnect` database is designed using a **relational schema** that supports the platform's modular features such as orphan sponsorship, donations, volunteer services, emergency support, logistics, and real-time messaging.
