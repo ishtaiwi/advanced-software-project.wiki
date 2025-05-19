@@ -1,6 +1,6 @@
 #  Welcome to HopeConnect Wiki
 
-This is the official documentation hub for **HopeConnect** — a full-stack humanitarian platform that connects **donors** and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
+This is the official documentation hub for **HopeConnect** — a humanitarian platform that connects **donors** and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
 
 
 
