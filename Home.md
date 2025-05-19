@@ -54,8 +54,6 @@ HopeConnect bridges the gap between donors and orphaned children by providing a 
 
 #  System Architecture - HopeConnect
 
-## Overview
-
 The **HopeConnect** platform follows a **modular, layered architecture** using the **Model-View-Controller (MVC)** pattern. It is designed for scalability, maintainability, and security, enabling seamless interaction between users (Admins, Donors, Volunteers) and services (Sponsorships, Donations, Emergency Campaigns, etc.).
 
 ---
