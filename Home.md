@@ -15,7 +15,7 @@ This is the official documentation hub for **HopeConnect** — a full-stack huma
 | **Volunteer Matching**         | Intelligent matching between registered volunteers and posted needs |
 | **Trust & Transparency**       | Donor dashboards, verified NGOs, reviews & ratings system |
 | **Emergency Support System**   | Real-time emergency relief campaigns with email notifications |
-| **Logistics & Delivery Tracking** | Real-time tracking of deliveries using integrated maps |
+| **Logistics & Delivery Tracking** | tracking of deliveries |
 | **Revenue Model & Sustainability** | Small fees and NGO partnerships for long-term support |
 | **External API Integration**   | Integrate email, and weather APIs (dose not depend on the project) |
 
@@ -57,8 +57,8 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | **campaign_donations**| Donations linked to specific emergency campaigns. |
 | **deliveries**        | Tracks logistics of donated items (e.g., food, clothes) and their delivery status. |
 | **orphan_updates**    | Posts or status updates about orphans (health, schooling) to keep donors informed. |
-| **chatrooms**         | Metadata for donor-NGO chat sessions. |
-| **messages**          | Stores actual messages between donors and NGOs (real-time chat). |
+| **chatrooms**         | Metadata for all users chat sessions. |
+| **messages**          | Stores actual messages between users(real-time chat). |
 
 
 ---
@@ -72,7 +72,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | **JWT (JSON Web Token)**   | Backend              | Handles user authentication and role-based access control |
 | **bcrypt.js**              | Backend              | Encrypts passwords before storing them in the database |
 | **express-validator**      | Backend              | Validates user input and ensures data integrity |
-| **Socket.IO**              | Backend              | Enables real-time communication (chat) between donors and NGOs |
+| **Socket.IO**              | Backend              | Enables real-time communication (chat) between users |
 | **dotenv**                 | Backend              | Stores environment variables like secrets and API keys |
 | **Postman**                | Testing & Debugging  | Tests API endpoints and simulates client-server interaction |
 | **console.log + logging**  | Testing & Debugging  | Helps trace runtime errors and debug the backend |
@@ -91,7 +91,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 -  JWT-based Authentication & Role-based Access Control  
 -  Email Alerts for Emergency Campaigns  
--  Real-Time NGO–Donor Chat System  
+-  Real-Time users Chat System  
 -  Fully Tested with Postman  
 -  Modular, Clean Code Structure
 
