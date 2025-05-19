@@ -1,103 +1,60 @@
-#  HopeConnect - Wiki Home
+#  Welcome to HopeConnect Wiki
 
-Welcome to the official documentation for **HopeConnect**, a humanitarian platform that empowers donors, NGOs, and volunteers to support orphaned children in Gaza through transparent, secure, and real-time services.
+This is the official documentation hub for **HopeConnect** — a full-stack humanitarian platform that connects **donors**, **NGOs**, and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
 
 ---
 
 ##  Project Vision
 
-HopeConnect bridges the gap between donors and orphaned children by providing a centralized platform to:
-- Sponsor orphans through different donation models
-- Track and verify how funds and services are used
-- Coordinate volunteers with specific orphanage needs
-- Respond quickly to emergencies and crises
-- Monitor and deliver physical donations efficiently
+HopeConnect bridges the gap between donors and vulnerable children by offering a centralized and intelligent system that enables users to:
+
+- Sponsor orphans with real-time updates
+- Track how donations are used
+- Match volunteers with orphanage service needs
+- Launch and respond to emergency campaigns
+- Coordinate delivery and logistics for donated goods
 
 ---
 
-##  Key Features
+##  Core Features
 
 | Feature                        | Description |
 |-------------------------------|-------------|
-|  Orphan Profiles & Sponsorships | View and sponsor orphans; real-time updates on well-being |
-|  Donation Management         | Donate money, food, clothes, or school items; categorized giving |
-|  Volunteer Matching         | Match registered volunteers with service needs |
-|  Trust & Transparency        | Donor dashboards, verified orphanages, and reviews |
-|  Emergency Support System    | Launch/join urgent relief campaigns with email alerts |
-|  Logistics & Delivery Tracking | Track donation deliveries with mapping APIs |
-|  Revenue & Sustainability    | Support platform through small fees and NGO partnerships |
-|  External API Integration    | Integration with Email services, (use a weather external api dose not depend to the project) |
+| **Orphan Profiles & Sponsorships** | Browse and sponsor orphaned children with live profile updates |
+| **Donation Management**        | Donate money, clothes, food, or school items with category filters |
+| **Volunteer Matching**         | Intelligent matching between registered volunteers and posted needs |
+| **Trust & Transparency**       | Donor dashboards, verified NGOs, reviews & ratings system |
+| **Emergency Support System**   | Real-time emergency relief campaigns with email notifications |
+| **Logistics & Delivery Tracking** | Real-time tracking of deliveries using integrated maps |
+| **Revenue Model & Sustainability** | Small fees and NGO partnerships for long-term support |
+| **External API Integration**   | Integrate email, and weather APIs (dose not depend on the project) |
 
 ---
 
-##  Tech Stack
+##  System Architecture
 
-- **Backend**: Node.js + Express.js  
-- **Database**: MySQL 
-- **Authentication**: JWT (JSON Web Token)  
-- **Real-Time Communication**: Socket.IO  
-- **Emailing**: Nodemailer  
-- **Testing**: Postman  
-- **external api**: weather 
+HopeConnect uses a **Modular MVC Architecture** (Model–View–Controller), designed for scalability, performance, and separation of concerns:
 
+- **Model Layer**: Defines the database structures (MySQL).
+- **Controller Layer**: Handles business logic and processing requests/responses.
+- **Route Layer (API Layer)**: Defines endpoints exposed to clients (tested via Postman).
+- **Middleware Layer**: Implements JWT auth, validation, error handling, logging, etc.
+- **Database Layer**: Relational schema in MySQL to manage users, donations, orphans, messages, and more.
 
-
----
-
-##  Roles in the System
-
-- **Admin**: Full access to manage users, orphanages, and content  
-- **Donor**: Can donate, sponsor orphans, and communicate with NGOs  
-- **Volunteer**: Offers services and gets matched with requests  
+> ✅ View more on [Architecture](Architecture)
 
 ---
 
-#  System Architecture - HopeConnect
-
-The **HopeConnect** platform follows a **modular, layered architecture** using the **Model-View-Controller (MVC)** pattern. It is designed for scalability, maintainability, and security, enabling seamless interaction between users (Admins, Donors, Volunteers) and services (Sponsorships, Donations, Emergency Campaigns, etc.).
-
----
-
-## Architecture Style: MVC (Model–View–Controller)
-
-- **Model**: Represents the application's data structure and interacts with the database (MySQL). Examples: `Orphan`, `User`, `Donation`, `VolunteerRequest`.
-- **View**: (Optional for now) Could be integrated with React or HTML/CSS for dashboards or chat interfaces.
-- **Controller**: Contains the core business logic and handles client requests by calling appropriate models and services.
-
----
-
-##  System Layers
-
----
-
-|------------------------|
-|   Client (Frontend)    |  → (Postman)
-|------------------------|
-|   API Layer (Routes)   |  → Defines endpoints and routes
-|------------------------|
-| Controller Layer       |  → Handles logic, validation, and processing
-|------------------------|
-| middleware/Helper Layer|  → Reusable functions (e.g., JWT, logging)
-|------------------------|
-|   Data Access Layer    |  → MySQL with MySQL2 for queries
-|------------------------|
-|   Database (MySQL)     |  → Stores all persistent data
-|------------------------|
-
----
-
-#  Database Architecture - HopeConnect
+# 🗃️ Database Architecture - HopeConnect
 
 The `hopeconnect` database is designed using a **relational schema** that supports the platform's modular features such as orphan sponsorship, donations, volunteer services, emergency support, logistics, and real-time messaging.
 
 ---
 
-##  Tables Overview
-
----
+## 📊 Tables Overview
 
 | Table Name            | Description |
-|-----------------------|-------------|
+|----------------------|-------------|
 | **users**             | Stores user accounts (Admin, Donor, Volunteer) with hashed passwords and roles. |
 | **orphans**           | Contains profiles of orphaned children including age, health, background, and status. |
 | **sponsorships**      | Tracks sponsorship relationships between donors and orphans. |
@@ -107,23 +64,47 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | **volunteers**        | Volunteer profiles and service info (skills, availability). |
 | **volunteer_requests**| Requests made by organizations for volunteer services. |
 | **volunteer_matches** | Stores matches between volunteers and specific requests. |
-| **emergency_campaigns**| Campaigns for urgent aid (e.g., food, medical). |
+| **emergency_campaigns** | Campaigns for urgent aid (e.g., food, medical). |
 | **campaign_donations**| Donations linked to specific emergency campaigns. |
 | **deliveries**        | Tracks logistics of donated items (e.g., food, clothes) and their delivery status. |
 | **orphan_updates**    | Posts or status updates about orphans (health, schooling) to keep donors informed. |
 | **chatrooms**         | Metadata for donor-NGO chat sessions. |
 | **messages**          | Stores actual messages between donors and NGOs (real-time chat). |
 
----
-
-##  Project Highlights
-
-- Full **JWT-based authentication** system  
-- **Role-based access control**  
-- Email notification system for emergency updates  
-- Centralized error handling and request logging  
-- Modular code structure with MVC separation
 
 ---
 
+## 🛠️ Tech Stack
 
+| Layer              | Technology |
+|--------------------|------------|
+| Backend            | Node.js + Express.js |
+| Database           | MySQL with MySQL2 |
+| Authentication     | JWT (JSON Web Tokens) |
+| Real-time Messaging| Socket.IO |
+| Email Notifications| Nodemailer |
+| API Testing        | Postman |
+| External APIs      | Weather API, Maps API (optional) |
+
+---
+
+## 👤 System Roles
+
+| Role      | Capabilities |
+|-----------|--------------|
+| **Admin** | Manage users, data, and platform settings |
+| **Donor** | Donate, sponsor orphans, and chat with NGOs |
+| **Volunteer** | Provide services and respond to posted needs |
+
+---
+
+## ✅ Highlights
+
+- 🛡️ JWT-based Authentication & Role-based Access Control  
+- 📬 Email Alerts for Emergency Campaigns  
+- 📦 Delivery Tracking via Logistics Module  
+- 💬 Real-Time NGO–Donor Chat System  
+- 🧪 Fully Tested with Postman  
+- 🧱 Modular, Clean Code Structure
+
+---
