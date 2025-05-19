@@ -2,17 +2,7 @@
 
 This is the official documentation hub for **HopeConnect** — a full-stack humanitarian platform that connects **donors** and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
 
----
 
-##  Project Vision
-
-HopeConnect bridges the gap between donors and vulnerable children by offering a centralized and intelligent system that enables users to:
-
-- Sponsor orphans with real-time updates
-- Track how donations are used
-- Match volunteers with orphanage service needs
-- Launch and respond to emergency campaigns
-- Coordinate delivery and logistics for donated goods
 
 ---
 
