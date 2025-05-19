@@ -1,6 +1,6 @@
 #  Welcome to HopeConnect Wiki
 
-This is the official documentation hub for **HopeConnect** — a full-stack humanitarian platform that connects **donors**, **NGOs**, and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
+This is the official documentation hub for **HopeConnect** — a full-stack humanitarian platform that connects **donors** and **volunteers** to support **orphaned children in Gaza** through **secure**, **transparent**, and **real-time services**.
 
 ---
 
@@ -45,13 +45,13 @@ HopeConnect uses a **Modular MVC Architecture** (Model–View–Controller), des
 
 ---
 
-# 🗃️ Database Architecture - HopeConnect
+#  Database Architecture - HopeConnect
 
 The `hopeconnect` database is designed using a **relational schema** that supports the platform's modular features such as orphan sponsorship, donations, volunteer services, emergency support, logistics, and real-time messaging.
 
 ---
 
-## 📊 Tables Overview
+##  Tables Overview
 
 | Table Name            | Description |
 |----------------------|-------------|
@@ -74,7 +74,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 ---
 
-## 🛠️ Tech Stack
+##  Tech Stack
 
 | Layer              | Technology |
 |--------------------|------------|
@@ -88,7 +88,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 ---
 
-## 👤 System Roles
+##  System Roles
 
 | Role      | Capabilities |
 |-----------|--------------|
@@ -98,13 +98,12 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 ---
 
-## ✅ Highlights
+## Highlights
 
-- 🛡️ JWT-based Authentication & Role-based Access Control  
-- 📬 Email Alerts for Emergency Campaigns  
-- 📦 Delivery Tracking via Logistics Module  
-- 💬 Real-Time NGO–Donor Chat System  
-- 🧪 Fully Tested with Postman  
-- 🧱 Modular, Clean Code Structure
+-  JWT-based Authentication & Role-based Access Control  
+-  Email Alerts for Emergency Campaigns  
+-  Real-Time NGO–Donor Chat System  
+-  Fully Tested with Postman  
+-  Modular, Clean Code Structure
 
 ---
