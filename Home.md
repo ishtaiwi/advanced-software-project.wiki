@@ -76,15 +76,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | API Testing        | Postman |
 | External APIs      | Weather API, Maps API (optional) |
 
----
 
-##  System Roles
-
-| Role      | Capabilities |
-|-----------|--------------|
-| **Admin** | Manage users, data, and platform settings |
-| **Donor** | Donate, sponsor orphans, and chat with NGOs |
-| **Volunteer** | Provide services and respond to posted needs |
 
 ---
 
