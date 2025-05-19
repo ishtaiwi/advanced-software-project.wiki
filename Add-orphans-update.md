@@ -1,0 +1,3 @@
+The orphan_updates feature stores updates about orphans' conditions, progress, or any important changes. It helps donors stay informed about the lives of the orphans they support and ensures transparency in the sponsorship process.
+
+Each update includes a title, description, and timestamps, and is linked to a specific orphan. These updates may include health reports, educational achievements, emotional status, or relocation information.
