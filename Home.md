@@ -63,7 +63,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 ---
 
-## ⚙️ Technology Used
+## Technology Used
 
 | Tool/Library               | Category             | Purpose |
 |----------------------------|----------------------|---------|
