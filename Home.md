@@ -99,7 +99,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 ---
 
 | Table Name            | Description |
-|----------------------|-------------|
+|-----------------------|-------------|
 | **users**             | Stores user accounts (Admin, Donor, Volunteer) with hashed passwords and roles. |
 | **orphans**           | Contains profiles of orphaned children including age, health, background, and status. |
 | **sponsorships**      | Tracks sponsorship relationships between donors and orphans. |
@@ -109,7 +109,7 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | **volunteers**        | Volunteer profiles and service info (skills, availability). |
 | **volunteer_requests**| Requests made by organizations for volunteer services. |
 | **volunteer_matches** | Stores matches between volunteers and specific requests. |
-| **emergency_campaigns** | Campaigns for urgent aid (e.g., food, medical). |
+| **emergency_campaigns**| Campaigns for urgent aid (e.g., food, medical). |
 | **campaign_donations**| Donations linked to specific emergency campaigns. |
 | **deliveries**        | Tracks logistics of donated items (e.g., food, clothes) and their delivery status. |
 | **orphan_updates**    | Posts or status updates about orphans (health, schooling) to keep donors informed. |
