@@ -6,6 +6,14 @@ This is the official documentation hub for **HopeConnect** — a full-stack huma
 
 ---
 
+## Authors
+
+* Osama Ishtaiwi 
+
+* Jad Kawa
+
+---
+
 ##  Core Features
 
 | Feature                        | Description |
