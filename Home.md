@@ -63,17 +63,25 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 
 ---
 
-##  Tech Stack
+## ⚙️ Technology Used
 
-| Layer              | Technology |
-|--------------------|------------|
-| Backend            | Node.js + Express.js |
-| Database           | MySQL with MySQL2 |
-| Authentication     | JWT (JSON Web Tokens) |
-| Real-time Messaging| Socket.IO |
-| Email Notifications| Nodemailer |
-| API Testing        | Postman |
-| External APIs      | Weather API, Maps API (optional) |
+| Tool/Library               | Category             | Purpose |
+|----------------------------|----------------------|---------|
+| **Node.js**                | Backend              | Runs the server and enables JavaScript on the backend |
+| **Express.js**             | Backend              | Builds RESTful APIs and manages routing logic |
+| **JWT (JSON Web Token)**   | Backend              | Handles user authentication and role-based access control |
+| **bcrypt.js**              | Backend              | Encrypts passwords before storing them in the database |
+| **express-validator**      | Backend              | Validates user input and ensures data integrity |
+| **Socket.IO**              | Backend              | Enables real-time communication (chat) between donors and NGOs |
+| **dotenv**                 | Backend              | Stores environment variables like secrets and API keys |
+| **Postman**                | Testing & Debugging  | Tests API endpoints and simulates client-server interaction |
+| **console.log + logging**  | Testing & Debugging  | Helps trace runtime errors and debug the backend |
+| **HTTP Status Codes**      | Testing & Debugging  | Uses standard HTTP responses (e.g., 200, 400, 403, 500) for consistent error handling |
+| **MySQL**                  | Database             | Main relational database to store all persistent platform data |
+| **mysql2**                 | Database             | Node.js client library for connecting to MySQL from the backend |
+| **Nodemailer**             | External APIs        | Sends email notifications (e.g., emergency alerts) |
+| **Weather API**(Additional unrelated to the project)| External APIs    | External service used to fetch and display weather-related data |
+
 
 
 
