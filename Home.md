@@ -70,7 +70,8 @@ The **HopeConnect** platform follows a **modular, layered architecture** using t
 
 ##  System Layers
 
-```plaintext
+---
+
 |------------------------|
 |   Client (Frontend)    |  → (Postman)
 |------------------------|
@@ -94,6 +95,8 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 ---
 
 ##  Tables Overview
+
+---
 
 | Table Name            | Description |
 |----------------------|-------------|
