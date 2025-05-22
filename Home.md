@@ -90,33 +90,31 @@ The `hopeconnect` database is designed using a **relational schema** that suppor
 | **Nodemailer**             | External APIs        | Sends email notifications (e.g., emergency alerts) |
 | **Weather API**(Additional unrelated to the project)| External APIs    | External service used to fetch and display weather-related data |
 
+
 ---
-## Dependencies
-*axios
 
-*bcrypt
 
-*cors
+##  Dependencies
 
-*dotenv
+- `axios`  
+- `bcrypt`  
+- `cors`  
+- `dotenv`  
+- `express`  
+- `express-validator`  
+- `hopeconnect`  
+- `jsonwebtoken`  
+- `mysql2`  
+- `nodemailer`  
+- `socket.io`  
 
-*express
+## Dev Dependencies
 
-*express-validator
-
-*jsonwebtoken
-
-*mysql2
-
-*nodemailer
-
-*socket.io
-
- ##Dev Dependencies
-*nodemon
+- `nodemon`  
 
 
 ---
+
 
 ## Highlights
 
